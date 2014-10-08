@@ -9,6 +9,10 @@ Graphlib-dot is a [DOT language](http://www.graphviz.org/content/dot-language) p
     * [Source Build](#source-build)
 * [Example](#example)
 * [API Reference](#api)
+    * [graphlibDot.read](#graphlibdot-read)
+    * [graphlibDot.readMany](#graphlibdot-readmany)
+    * [graphlibDot.write](#graphlibdot-write)
+    * [graphlib](#graphlib)
 * [Limitations](#limitations)
 * [Bug Tracking](/cpettitt/graphlib-dot/issues)
 * [[Contributing]]
@@ -71,7 +75,7 @@ console.log(dot.write(graph))
 
 ## API
 
-### read(str)
+<a name="graphlibdot-read" href="#graphlibdot-read">#</a> graphlibDot.**read**(*str*)
 
 Reads a single DOT graph from the `str` and returns it a `Graph`
 representation. By default the `Graph` will be a compound multigraph. Using the
@@ -120,7 +124,7 @@ itself is not preserved during the parsing process. Graphviz's DOT also loses
 default information under most circumstances; however we've opted to make it
 consistently always the case.
 
-### readMany(str)
+<a name="graphlibdot-readmany" href="#graphlibdot-readmany">#</a> graphlibDot.**readMany**(*str*)
 
 Parses one or more DOT graphs from `str` in a manner similar to that used
 by parse for individual graphs.
@@ -134,7 +138,7 @@ digraphs.length;
 // => 2
 ```
 
-### write(graph)
+<a name="graphlibdot-write" href="#graphlibdot-write">#</a> graphlibDot.**write**(*graph*)
 
 Writes a `String` representation of the given `graph` in the DOT language.
 
@@ -175,6 +179,10 @@ console.log(dot.write(digraph));
 //      1 -> 2 [label="A label"]
 //  }
 ```
+
+<a name="graphlibdot-graphlib" href="#graphlibdot-graphlib">#</a> graphlibDot.graphlib
+
+When used as a browser bundle graphlib-dot exports the version of graphlib it uses. The [graphlib API](https://github.com/cpettitt/graphlib/wiki/API-Reference) is documented on the [graphlib wiki](https://github.com/cpettitt/graphlib/wiki).
 
 ## Limitations
 
