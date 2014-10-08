@@ -62,7 +62,7 @@ var fs = require('fs')
 var dot = require('graphlib-dot')
 
 var graph = dot.read(fs.readFileSync('your-dot-file.dot', 'UTF-8'));
-// Tou can pass `graph` to dagre or some other graphlib compatible
+// You can pass `graph` to dagre or some other graphlib compatible
 // graph library.
 
 // You can also write a graph to a graphviz string.
