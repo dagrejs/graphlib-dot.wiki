@@ -41,10 +41,10 @@ You can get the latest browser-ready scripts:
 * [graphlib-dot.js](http://cpettitt.github.io/project/graphlib-dot/latest/graphlib-dot.js)
 * [graphlib-dot.min.js](http://cpettitt.github.io/project/graphlib-dot/latest/graphlib-dot.min.js)
 
-You can also get the scripts for a particular version. For example, to get v0.5.1:
+You can also get the scripts for a particular version. For example, to get v0.5.2:
 
-* [graphlib-dot.js](http://cpettitt.github.io/project/graphlib-dot/v0.5.1/graphlib-dot.js)
-* [graphlib-dot.min.js](http://cpettitt.github.io/project/graphlib-dot/v0.5.1/graphlib-dot.min.js)
+* [graphlib-dot.js](http://cpettitt.github.io/project/graphlib-dot/v0.5.2/graphlib-dot.js)
+* [graphlib-dot.min.js](http://cpettitt.github.io/project/graphlib-dot/v0.5.2/graphlib-dot.min.js)
 
 Look at the [releases page](https://github.com/cpettitt/graphlib-dot/releases) to find a list of versions.
 
