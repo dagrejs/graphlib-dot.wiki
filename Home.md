@@ -12,7 +12,7 @@ Graphlib-dot is a [DOT language](http://www.graphviz.org/content/dot-language) p
     * [graphlibDot.read](#graphlibdot-read)
     * [graphlibDot.readMany](#graphlibdot-readmany)
     * [graphlibDot.write](#graphlibdot-write)
-    * [graphlib](#graphlib)
+    * [graphlib](#graphlibdot-graphlib)
 * [Limitations](#limitations)
 * [Bug Tracking](/cpettitt/graphlib-dot/issues)
 * [[Contributing]]
@@ -180,7 +180,7 @@ console.log(dot.write(digraph));
 //  }
 ```
 
-<a name="graphlibdot-graphlib" href="#graphlibdot-graphlib">#</a> graphlibDot.graphlib
+<a name="graphlibdot-graphlib" href="#graphlibdot-graphlib">#</a> graphlibDot.**graphlib**
 
 When used as a browser bundle graphlib-dot exports the version of graphlib it uses. The [graphlib API](https://github.com/cpettitt/graphlib/wiki/API-Reference) is documented on the [graphlib wiki](https://github.com/cpettitt/graphlib/wiki).
 
