@@ -12,7 +12,7 @@ Graphlib-dot is a [DOT language](http://www.graphviz.org/content/dot-language) p
     * [graphlibDot.read](#graphlibdot-read)
     * [graphlibDot.readMany](#graphlibdot-readmany)
     * [graphlibDot.write](#graphlibdot-write)
-    * [graphlib](#graphlibdot-graphlib)
+    * [graphlibDot.graphlib](#graphlibdot-graphlib)
 * [Limitations](#limitations)
 * [Bug Tracking](/cpettitt/graphlib-dot/issues)
 * [[Contributing]]
