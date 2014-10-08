@@ -178,8 +178,6 @@ console.log(dot.write(digraph));
 
 ## Limitations
 
-# Limitations
-
 * The parser does not work for HTML strings.
 * The parser ignores port and compass statements when handling node statements.
   For example, a node `a:port:nw [attr1=val]' will be treated as though it were
