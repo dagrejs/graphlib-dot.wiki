@@ -9,6 +9,7 @@ Graphlib-dot is a [DOT language](http://www.graphviz.org/content/dot-language) p
     * [Source Build](#source-build)
 * [Example](#example)
 * [API Reference](#api)
+* [Limitations](#limitations)
 * [Bug Tracking](/cpettitt/graphlib-dot/issues)
 * [[Contributing]]
 * [License](#license)
