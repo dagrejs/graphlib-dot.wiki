@@ -1,4 +1,4 @@
-Graphlib-dot is a [DOT language](http://www.graphviz.org/content/dot-language) parser / writer for [graphlib](https://github.com/cpettitt/graphlib).
+Graphlib-dot is a [DOT language](http://www.graphviz.org/content/dot-language) parser / writer for [graphlib](https://github.com/dagrejs/graphlib).
 
 # Table of Contents
 
@@ -14,7 +14,7 @@ Graphlib-dot is a [DOT language](http://www.graphviz.org/content/dot-language) p
     * [graphlibDot.write](#graphlibdot-write)
     * [graphlibDot.graphlib](#graphlibdot-graphlib)
 * [Limitations](#limitations)
-* [Bug Tracking](/cpettitt/graphlib-dot/issues)
+* [Bug Tracking](/dagrejs/graphlib-dot/issues)
 * [[Contributing]]
 * [License](#license)
 
@@ -38,15 +38,15 @@ You can install graphlib-dot with bower using the following command:
 
 You can get the latest browser-ready scripts:
 
-* [graphlib-dot.js](http://cpettitt.github.io/project/graphlib-dot/latest/graphlib-dot.js)
-* [graphlib-dot.min.js](http://cpettitt.github.io/project/graphlib-dot/latest/graphlib-dot.min.js)
+* [graphlib-dot.js](http://dagrejs.github.io/project/graphlib-dot/latest/graphlib-dot.js)
+* [graphlib-dot.min.js](http://dagrejs.github.io/project/graphlib-dot/latest/graphlib-dot.min.js)
 
-You can also get the scripts for a particular version. For example, to get v0.5.2:
+You can also get the scripts for a particular version. For example, to get v0.6.3:
 
-* [graphlib-dot.js](http://cpettitt.github.io/project/graphlib-dot/v0.5.2/graphlib-dot.js)
-* [graphlib-dot.min.js](http://cpettitt.github.io/project/graphlib-dot/v0.5.2/graphlib-dot.min.js)
+* [graphlib-dot.js](http://dagrejs.github.io/project/graphlib-dot/v0.6.3/graphlib-dot.js)
+* [graphlib-dot.min.js](http://dagrejs.github.io/project/graphlib-dot/v0.6.3/graphlib-dot.min.js)
 
-Look at the [releases page](https://github.com/cpettitt/graphlib-dot/releases) to find a list of versions.
+Look at the [releases page](https://github.com/dagrejs/graphlib-dot/releases) to find a list of versions.
 
 ### Source Build
 
@@ -182,7 +182,7 @@ console.log(dot.write(digraph));
 
 <a name="graphlibdot-graphlib" href="#graphlibdot-graphlib">#</a> graphlibDot.**graphlib**
 
-When used as a browser bundle graphlib-dot exports the version of graphlib it uses. The [graphlib API](https://github.com/cpettitt/graphlib/wiki/API-Reference) is documented on the [graphlib wiki](https://github.com/cpettitt/graphlib/wiki).
+When used as a browser bundle graphlib-dot exports the version of graphlib it uses. The [graphlib API](https://github.com/dagrejs/graphlib/wiki/API-Reference) is documented on the [graphlib wiki](https://github.com/dagrejs/graphlib/wiki).
 
 ## Limitations
 
@@ -195,4 +195,4 @@ When used as a browser bundle graphlib-dot exports the version of graphlib it us
 
 ## License
 
-Graphlib-dot is licensed under the terms of the MIT License. See [LICENSE](/cpettitt/graphlib-dot/blob/master/LICENSE) for details.
+Graphlib-dot is licensed under the terms of the MIT License. See [LICENSE](/dagrejs/graphlib-dot/blob/master/LICENSE) for details.
