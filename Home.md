@@ -1,4 +1,4 @@
-Graphlib-dot is a [DOT language](http://www.graphviz.org/content/dot-language) parser / writer for [graphlib](https://github.com/dagrejs/graphlib).
+Graphlib-dot is a [DOT language](http://www.graphviz.org/content/dot-language) parser and writer for [graphlib](https://github.com/dagrejs/graphlib).
 
 # Table of Contents
 
