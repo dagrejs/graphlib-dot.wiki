@@ -188,7 +188,7 @@ When used as a browser bundle graphlib-dot exports the version of graphlib it us
 
 * The parser does not work for HTML strings.
 * The parser ignores port and compass statements when handling node statements.
-  For example, a node `a:port:nw [attr1=val]' will be treated as though it were
+  For example, a node `a:port:nw [attr1=val]` will be treated as though it were
   defined `a [attr1=val]`.
 * Defaults are expanded during parsing and are otherwise not preserved. This is
   similar to the behavior exhibited by `dot`.
