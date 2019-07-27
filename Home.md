@@ -3,7 +3,7 @@ Graphlib-dot is a [DOT language](http://www.graphviz.org/content/dot-language) p
 # Table of Contents
 
 * [Installing](#installing)
-    * [NPM Install](#npm-install)
+    * [npm Install](#npm-install)
     * [Bower Install](#bower-install)
     * [Browser Scripts](#browser-scripts)
     * [Source Build](#source-build)
@@ -20,7 +20,7 @@ Graphlib-dot is a [DOT language](http://www.graphviz.org/content/dot-language) p
 
 ## Installing 
 
-### NPM Install
+### npm Install
 
 Before installing this library you need to install the [npm package manager](http://npmjs.org/).
 
