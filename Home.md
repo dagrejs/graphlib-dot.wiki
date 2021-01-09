@@ -160,7 +160,7 @@ console.log(dot.write(digraph));
 //  }
 ```
 
-Note that the graph was "strict" because we did not construct it with the `multigraph` proeprty. To get a non-strict graph:
+Note that the graph was "strict" because we did not construct it with the `multigraph` property. To get a non-strict graph:
 
 ```js
 var Graph = require("graphlib").Graph,
