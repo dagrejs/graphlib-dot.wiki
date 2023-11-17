@@ -26,13 +26,7 @@ Before installing this library you need to install the [npm package manager](htt
 
 To get graphlib-dot from npm, use:
 
-    $ npm install graphlib-dot
-
-### Bower Install
-
-You can install graphlib-dot with bower using the following command:
-
-    $ bower install graphlib-dot
+    $ npm install @dagrejs/graphlib-dot
 
 ### Browser Scripts
 
